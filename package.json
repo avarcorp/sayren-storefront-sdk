@@ -1,0 +1,62 @@
+{
+  "name": "@sayren/storefront-sdk",
+  "version": "0.41.0",
+  "main": "./dist/index.mjs",
+  "types": "./dist/index.d.mts",
+  "exports": {
+    ".": {
+      "development": "./src/index.ts",
+      "types": "./dist/index.d.mts",
+      "default": "./dist/index.mjs"
+    },
+    "./analytics": {
+      "development": "./src/analytics/index.ts",
+      "types": "./dist/analytics/index.d.mts",
+      "default": "./dist/analytics/index.mjs"
+    },
+    "./auth": {
+      "development": "./src/auth/index.ts",
+      "types": "./dist/auth/index.d.mts",
+      "default": "./dist/auth/index.mjs"
+    },
+    "./payments": {
+      "development": "./src/payments/index.ts",
+      "types": "./dist/payments/index.d.mts",
+      "default": "./dist/payments/index.mjs"
+    },
+    "./server": {
+      "development": "./src/server/index.ts",
+      "types": "./dist/server/index.d.mts",
+      "default": "./dist/server/index.mjs"
+    }
+  },
+  "scripts": {
+    "build": "tsdown",
+    "dev": "tsdown --watch",
+    "lint": "biome check .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "check": "npm run lint && npm run typecheck && npm test && npm run build"
+  },
+  "dependencies": {
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.8",
+    "tsdown": "0.23.7",
+    "typescript": "6.0.3",
+    "vitest": "5.1.0"
+  },
+  "type": "module",
+  "license": "UNLICENSED",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/avarcorp/sayren-storefront-sdk.git"
+  },
+  "files": [
+    "dist",
+    "src"
+  ],
+  "description": "sayren 스토어프론트 API SDK — zod 스키마 + fetch 클라이언트 + 브라우저 결제·분석·인증 모듈",
+  "private": true
+}
