@@ -54,3 +54,7 @@ node scripts/check-exports.mjs
 검사 순서는 Biome, 타입 검사, Vitest, 빌드입니다. 마지막 명령은 빌드한 다섯 모듈의 진입점을 확인합니다.
 
 [기여 방법](CONTRIBUTING.md)을 참고하세요. 이 저장소는 소스와 테스트를 관리하며 npm 배포는 별도 릴리스 절차에서 진행합니다.
+
+## 라이선스
+
+이 저장소의 소스 코드는 [Apache License 2.0](LICENSE)에 따라 사용할 수 있습니다.
